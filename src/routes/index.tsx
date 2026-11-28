@@ -30,7 +30,6 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 import portraitAsset from "@/assets/ankit-portrait.jpg.asset.json";
-import analyticsCertificateAsset from "@/assets/data-analytics-ai-tools-certificate.pdf.asset.json";
 
 const GITHUB_USERNAME = "Ankit-sharma1920";
 const GITHUB_URL = `https://github.com/${GITHUB_USERNAME}`;
@@ -54,7 +53,7 @@ const navItems: Array<{ id: SectionId; label: string }> = [
 ];
 
 const certificates = [
-  { title: "Data Analytics with AI Tools", detail: "40 Days Training Program", issuer: "SKDeft / Dayanand Academy of Management Studies", date: "June 2026", url: analyticsCertificateAsset.url },
+  { title: "Data Analytics with AI Tools", detail: "40 Days Training Program", issuer: "SKDeft / Dayanand Academy of Management Studies", date: "June 2026", url: "/certificates/data-analytics-with-ai-tools.pdf" },
   { title: "Python", detail: "40 Days Training Program", issuer: "Dayanand Academy of Management Studies", date: "July 2025" },
   { title: "Database Management System", detail: "Project Training", issuer: "SKDeft", date: "Details available on request" },
   { title: "Getting Started with Cybersecurity", detail: "", issuer: "IBM SkillsBuild", date: "June 2026", url: "https://www.credly.com/badges/093cf9d9-9cae-4ce3-8a28-2e0f82907114" },
