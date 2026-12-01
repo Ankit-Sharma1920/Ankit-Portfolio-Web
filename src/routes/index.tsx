@@ -53,7 +53,7 @@ const navItems: Array<{ id: SectionId; label: string }> = [
 ];
 
 const certificates = [
-  { title: "Data Analytics with AI Tools", detail: "40 Days Training Program", issuer: "SKDeft / Dayanand Academy of Management Studies", date: "June 2026", url: "/certificates/data-analytics-with-ai-tools.pdf" },
+  { title: "Data Analytics with AI Tools", detail: "40 Days Training Program", issuer: "SKDeft / Dayanand Academy of Management Studies", date: "June 2026", url: "/certificate.pdf" },
   { title: "Python", detail: "40 Days Training Program", issuer: "Dayanand Academy of Management Studies", date: "July 2025" },
   { title: "Database Management System", detail: "Project Training", issuer: "SKDeft", date: "Details available on request" },
   { title: "Getting Started with Cybersecurity", detail: "", issuer: "IBM SkillsBuild", date: "June 2026", url: "https://www.credly.com/badges/093cf9d9-9cae-4ce3-8a28-2e0f82907114" },
